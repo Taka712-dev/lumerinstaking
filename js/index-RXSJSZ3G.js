@@ -34438,7 +34438,7 @@ function ex(t) {
 }
 
 function Au(t) {
-  return `${Wn(t,Ho)} LUMERIN`
+  return `${Wn(t,Ho)} LMRAI`
 }
 
 function E4(t) {
@@ -34512,7 +34512,7 @@ var tx = t => mr.default.createElement("span", {
   }),
   bo = t => mr.default.createElement(tx, {
     value: t.value,
-    currency: "LUMERIN",
+    currency: "LMRAI",
     decimals: Ho
   }),
   T4 = t => mr.default.createElement(tx, {
@@ -35548,14 +35548,14 @@ var _4 = () => {
     alt: "Home Element"
   }), d.default.createElement(as, null, d.default.createElement("h1", {
     className: "cta"
-  }, "Stake LUMERIN,", d.default.createElement("br", null), "Get MOR"), d.default.createElement("h2", {
+  }, "Stake LMRAI,", d.default.createElement("br", null), "Get MOR"), d.default.createElement("h2", {
     className: "sub-cta"
   }, "Your Pathway to Effortless Rewards"), d.default.createElement("div", {
     className: "cta-buttons"
   }, t ? d.default.createElement(d.default.Fragment, null, d.default.createElement(Rn, {
     className: "button button-primary",
     to: "/pools"
-  }, "Stake LUMERIN"), d.default.createElement(il, {
+  }, "Stake LMRAI"), d.default.createElement(il, {
     onClick: () => e()
   }, "Disconnect")) : d.default.createElement(d.default.Fragment, null, d.default.createElement(il, {
     className: "button-primary",
@@ -36213,7 +36213,7 @@ function hU(t, e, r, n) {
     let i = q4(t, r);
     return e !== void 0 && i > e ? {
       value: i,
-      error: "Insufficient LUMERIN balance"
+      error: "Insufficient LMRAI balance"
     } : {
       value: i,
       error: ""
@@ -38053,7 +38053,7 @@ var x8 = () => {
     onClick: w
   }, "Max")), d.default.createElement("label", {
     htmlFor: "stake-amount"
-  }, d.default.createElement(B4, null), " LUMERIN")), d.default.createElement("div", {
+  }, d.default.createElement(B4, null), " LMRAI")), d.default.createElement("div", {
     className: "lmr-balance"
   }, d.default.createElement("div", {
     className: "title"
@@ -38362,7 +38362,7 @@ var S8 = () => {
     className: "to"
   })), d.default.createElement("div", {
     className: "pool-name"
-  }, "LUMERIN ", d.default.createElement(Wg, {
+  }, "LMRAI ", d.default.createElement(Wg, {
     className: "pool-direction-chevron",
     angle: 90,
     width: "0.7em"
@@ -39188,7 +39188,7 @@ var Kx = sp({
   })],
   metadata: {
     name: "Lumerin Morpheus Staking",
-    description: "Stake your LUMERIN tokens to earn rewards in MOR",
+    description: "Stake your LMRAI tokens to earn rewards in MOR",
     url: "https://staking.mor.lumerin.io",
     icons: ["https://avatars.githubusercontent.com/u/37784886"]
   }
