@@ -1,0 +1,16 @@
+{
+  "name": "Lumerin Morpheus staking",
+  "short_name": "LUMERIN staking",
+  "icons": [
+    {
+      "src": "images/android-chrome-512x512.png",
+      "sizes": "512x512"
+    }
+  ],
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "display": "standalone",
+  "start_url": "/",
+  "orientation": "any",
+  "lang": "en"
+}
